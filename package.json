@@ -1,0 +1,15 @@
+{
+  "name": "evfilter-cli",
+  "version": "0.1.0",
+  "description": "Build eth_getLogs filter ranges from block windows and topic lists.",
+  "type": "module",
+  "author": "Annika Hofmann",
+  "license": "MIT",
+  "scripts": {
+    "evfilter": "node --experimental-strip-types src/cli.ts",
+    "test": "node --test --experimental-strip-types tests/"
+  },
+  "engines": {
+    "node": ">=22.6"
+  }
+}
